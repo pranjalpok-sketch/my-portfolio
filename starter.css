@@ -549,7 +549,7 @@ h2 {
 }
 
 
-/* MOBILE RESPONSIVE DESIGN */
+
 
 @media (max-width: 480px) {
 
@@ -581,4 +581,12 @@ h2 {
         padding: 20px;
     }
 
+}
+.profile-photo {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: 20px auto;
 }
